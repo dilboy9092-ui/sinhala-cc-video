@@ -1,0 +1,26 @@
+
+---
+
+## 🚀 Deploy කරන පිළිවෙල
+
+```bash
+# 1. Project එක හදන්න
+mkdir sinhala-cc-studio && cd sinhala-cc-studio
+# (උඩ තියෙන files ඔක්කොම ඒ folder එකට දාන්න)
+
+# 2. Install
+npm install
+
+# 3. Groq key එක ගන්න (free): https://console.groq.com/keys
+npx wrangler login
+npx wrangler pages project create sinhala-cc-studio
+npx wrangler pages secret put GROQ_API_KEY
+# gsk_... paste කරන්න
+
+# 4. Test locally
+npx wrangler pages dev -- npm run dev
+# → http://localhost:8788 ඕපන් කරන්න
+
+# 5. Deploy
+npm run deploy
+# → https://sinhala-cc-studio.pages.dev

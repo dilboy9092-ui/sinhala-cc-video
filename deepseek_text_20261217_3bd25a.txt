@@ -1,0 +1,11 @@
+Browser (Cloudflare Pages)
+   │  video → decode → 16 kHz mono → 8-min WAV chunks
+   ▼
+/api/transcribe   ← Pages Function (GROQ_API_KEY server-side, AI binding)
+   │
+   ├─ Tier 1: Groq whisper-large-v3         (word timestamps, 480 min/day free)
+   └─ Tier 2: Workers AI whisper-large-v3-turbo (segment timestamps, 214 min/day free)
+   ▼
+{ segments:[{start,end,text,words:[...]}] }
+   ▼
+segmentsToCaptions() → editable captions → ASS → ffmpeg.wasm → MP4

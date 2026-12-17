@@ -1,0 +1,39 @@
+sinhala-cc-studio/
+├── README.md
+├── package.json
+├── vite.config.ts
+├── tsconfig.json
+├── tailwind.config.js
+├── postcss.config.js
+├── index.html
+├── wrangler.toml
+├── .env.example
+├── functions/
+│   └── api/
+│       └── transcribe.ts
+├── public/
+│   └── fonts/  (sinhala + english fonts)
+├── src/
+│   ├── main.tsx
+│   ├── App.tsx
+│   ├── index.css
+│   ├── lib/
+│   │   ├── audio.ts           (extract chunks)
+│   │   ├── transcript.ts      (importTranscript)
+│   │   ├── captions.ts        (segment→cue algorithm)
+│   │   ├── ass.ts             (ASS builder)
+│   │   └── ffmpeg-wasm.ts     (export)
+│   ├── store/
+│   │   └── editor.ts          (zustand)
+│   ├── components/
+│   │   ├── Sidebar.tsx
+│   │   ├── Preview.tsx
+│   │   ├── RightPanel.tsx
+│   │   ├── Timeline.tsx
+│   │   ├── CaptionList.tsx
+│   │   ├── UploadZone.tsx
+│   │   ├── AIProgress.tsx
+│   │   └── ExportPanel.tsx
+│   └── types.ts
+└── tests/
+    └── captions.test.ts

@@ -1,0 +1,33 @@
+sinhala-cc-studio/
+├── README.md
+├── package.json
+├── wrangler.toml
+├── tsconfig.json
+├── vite.config.ts
+├── tailwind.config.js
+├── postcss.config.js
+├── index.html
+├── .gitignore
+├── functions/
+│   └── api/
+│       └── transcribe.ts
+├── src/
+│   ├── main.tsx
+│   ├── App.tsx
+│   ├── index.css
+│   ├── types.ts
+│   ├── lib/
+│   │   ├── audio.ts
+│   │   ├── captions.ts
+│   │   ├── ass.ts
+│   │   ├── export.ts
+│   │   └── transcript.ts
+│   ├── store/
+│   │   └── editor.ts
+│   └── components/
+│       ├── UploadZone.tsx
+│       ├── Preview.tsx
+│       ├── CaptionEditor.tsx
+│       ├── CaptionList.tsx
+│       ├── Timeline.tsx
+│       └── ExportPanel.tsx

@@ -1,0 +1,36 @@
+sinhala-cc-studio/
+├── README.md
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── tailwind.config.js
+├── postcss.config.js
+├── index.html
+├── wrangler.toml
+├── .gitignore
+├── public/
+│   └── fonts/
+│       └── .gitkeep                # user downloads .ttf here (see README)
+├── functions/
+│   └── api/
+│       └── transcribe.ts           # Pages Function = your backend
+└── src/
+    ├── main.tsx
+    ├── App.tsx
+    ├── index.css
+    ├── types.ts
+    ├── lib/
+    │   ├── audio.ts                # video → 16kHz mono WAV chunks
+    │   ├── captions.ts             # segments → captions + timing
+    │   ├── ass.ts                  # captions → ASS (libass-safe)
+    │   ├── srt.ts                  # captions → SRT
+    │   └── export.ts               # browser render via ffmpeg.wasm
+    ├── store/
+    │   └── editor.ts               # zustand state
+    └── components/
+        ├── UploadZone.tsx
+        ├── Preview.tsx
+        ├── CaptionList.tsx
+        ├── Timeline.tsx
+        ├── StylePanel.tsx
+        └── ExportPanel.tsx

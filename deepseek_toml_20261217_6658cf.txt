@@ -1,0 +1,9 @@
+name = "sinhala-cc-studio"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+[ai]
+binding = "AI"
+
+# Secrets (set via: npx wrangler pages secret put GROQ_API_KEY)
+# GROQ_API_KEY = "gsk_..."
